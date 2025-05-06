@@ -1,0 +1,1 @@
+The PiMost USB has a 12v input that supplies power to the board. The board also supports a deep sleep mode where it's current usage drops down to below 1ma. In this state the board will wake when there is signal detected on the MOST ring. To enable deep sleep the autoshutdown setting should be enabled from within most-explorer. Typically the board is wired into a permanent 12v.
